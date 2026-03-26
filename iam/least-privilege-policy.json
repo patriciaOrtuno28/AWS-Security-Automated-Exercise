@@ -1,0 +1,97 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "EC2ReadWrite",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:Describe*",
+        "ec2:CreateSecurityGroup",
+        "ec2:AuthorizeSecurityGroupIngress",
+        "ec2:AuthorizeSecurityGroupEgress",
+        "ec2:RevokeSecurityGroupIngress",
+        "ec2:CreateTags",
+        "ec2:RunInstances",
+        "ec2:TerminateInstances",
+        "ec2:StopInstances",
+        "ec2:StartInstances"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ALBReadWrite",
+      "Effect": "Allow",
+      "Action": [
+        "elasticloadbalancing:*"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "WAFReadWrite",
+      "Effect": "Allow",
+      "Action": [
+        "wafv2:*",
+        "waf-regional:*"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "SecurityServices",
+      "Effect": "Allow",
+      "Action": [
+        "guardduty:*",
+        "inspector2:*",
+        "macie2:*",
+        "securityhub:*"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "KMSAndSecrets",
+      "Effect": "Allow",
+      "Action": [
+        "kms:CreateKey",
+        "kms:Describe*",
+        "kms:List*",
+        "kms:Encrypt",
+        "kms:Decrypt",
+        "kms:GenerateDataKey",
+        "kms:CreateAlias",
+        "secretsmanager:CreateSecret",
+        "secretsmanager:GetSecretValue",
+        "secretsmanager:DescribeSecret",
+        "secretsmanager:ListSecrets",
+        "secretsmanager:RotateSecret"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "CloudTrailAndLogs",
+      "Effect": "Allow",
+      "Action": [
+        "cloudtrail:*",
+        "logs:*",
+        "s3:CreateBucket",
+        "s3:PutObject",
+        "s3:GetObject",
+        "s3:ListBucket",
+        "s3:PutBucketPolicy",
+        "s3:PutEncryptionConfiguration",
+        "s3:PutBucketVersioning"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "IAMReadOnly",
+      "Effect": "Allow",
+      "Action": [
+        "iam:GetRole",
+        "iam:ListRoles",
+        "iam:PassRole",
+        "iam:GetInstanceProfile",
+        "iam:ListInstanceProfiles"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

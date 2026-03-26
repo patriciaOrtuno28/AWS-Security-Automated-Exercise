@@ -1,0 +1,14 @@
+{
+  "note": "Sample file used to demonstrate Macie sensitive data detection.",
+  "warning": "This file contains fake data only — do NOT replace with real credentials.",
+  "sample_records": [
+    {
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "credit_card": "4111111111111111",
+      "ssn": "123-45-6789"
+    }
+  ],
+  "fake_aws_key": "AKIAIOSFODNN7EXAMPLE",
+  "fake_secret": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+}
